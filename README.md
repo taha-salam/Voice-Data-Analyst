@@ -13,8 +13,8 @@
 ## 👥 Group Members & Project Information
 
 - **Group Members:**
-  - **Taha Salam** (Registration Number: [Insert Reg No])
-  - **Adil Taimoor** (Registration Number: 23i-0104)
+  - **Taha Salam** (23i-3096)
+  - **Adil Taimoor** (23i-0104)
 - **Project Selected:** Project 4: Voice Data Analyst
 - **Course:** Natural Language Processing (Fall 2026)
 
