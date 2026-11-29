@@ -3,7 +3,7 @@
 > **A conversational, voice-driven multi-source business intelligence platform with 100% offline local speech processing, dynamic domain word correction, and zero-trust AST database security.**
 
 [![Python Version](https://img.shields.io/badge/python-3.11%20%7C%203.12%20%7C%203.13-blue.svg)](https://www.python.org/)
-[![Tests Passing](https://img.shields.io/badge/tests-29%20passed-brightgreen.svg)]()
+[![Tests Passing](https://img.shields.io/badge/tests-43%20passed-brightgreen.svg)]()
 [![Defense Success Rate](https://img.shields.io/badge/security%20guardrail-100%25%20blocked-success.svg)]()
 [![Local Speech](https://img.shields.io/badge/speech%20engine-100%25%20offline%20local-green.svg)]()
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
@@ -148,7 +148,7 @@ Open your browser to `http://localhost:8501`.
 
 ## 🧪 Running Automated Tests
 
-Run the full suite of **29 automated tests** (covering all 7 project phases):
+Run the full suite of **43 automated tests** (covering all 7 project phases and unseen database edge cases):
 
 ```powershell
 .\.venv\Scripts\pytest.exe -v
