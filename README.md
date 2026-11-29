@@ -10,6 +10,29 @@
 
 ---
 
+## 👥 Group Members & Project Information
+
+- **Group Members:**
+  - **Taha Salam** (Registration Number: [Insert Reg No])
+  - **Adil Taimoor** (Registration Number: 23i-0104)
+- **Project Selected:** Project 4: Voice Data Analyst
+- **Course:** Natural Language Processing (Fall 2026)
+
+---
+
+## 💻 Models, APIs, and Local Execution Breakdown
+
+- **Cloud Model & API:**
+  - **Groq API (`openai/gpt-oss-120b`):** Used for Text-to-SQL generation, query self-repair, ambiguity clarification, and concise executive summarization. It receives pruned schema metadata only, with zero customer data or raw audio.
+- **100% Offline Local Components (Zero Cloud Calls):**
+  - **Local Speech Recognition (ASR):** `faster-whisper` (`base.en`, quantized with `int8` CTranslate2 running on CPU). All voice audio recorded via the microphone stays on the local machine.
+  - **Local Speech Synthesis (TTS):** `pyttsx3` (Windows SAPI5 / Linux `espeak`). Generates spoken answers completely offline with fast sub-second turnaround.
+  - **Domain Word Correction:** Local in-memory entity harvesting and phonetic Levenshtein matching against real database values.
+  - **Zero-Trust Safety Guardrail:** `sqlglot` Abstract Syntax Tree compiler validation enforcing read-only `SELECT` queries before execution.
+  - **Database Engines:** Local SQLite relational databases (`olist.sqlite`, `inventory.sqlite`) and in-memory DuckDB for CSV files.
+
+---
+
 ## 📌 Project Overview
 
 The **Voice Data Analyst** empowers business executives, non-technical managers, and quantitative researchers to query complex relational databases and tabular data files using natural spoken English.
@@ -66,7 +89,7 @@ flowchart LR
 | :--- | :--- | :---: | :--- |
 | **Speech-to-Text (ASR)** | `faster-whisper` (`base.en`, int8) | **100% Offline Local** | Audio captured in-browser is transcribed directly on the local CPU via CTranslate2. **Zero voice audio ever leaves your computer.** |
 | **Text-to-Speech (TTS)** | `pyttsx3` (Windows SAPI5 / `espeak`) | **100% Offline Local** | Synthesizes spoken audio summaries completely disconnected from the internet (~300ms turnaround). |
-| **Text-to-SQL & Reasoning** | Groq API (`openai/gpt-oss-120b`) | **Cloud LPU** | Translates natural language into SQL with sub-2s generation latency. Sends pruned schema metadata only — **zero raw customer data is transmitted.** |
+| **Text-to-SQL & Reasoning** | Groq API (`openai/gpt-oss-120b`) | **Cloud LPU** | Translates natural language into SQL with sub-2s generation latency. Sends pruned schema metadata only; **zero raw customer data is transmitted.** |
 | **Security Guardrail** | `sqlglot` AST Parser | **100% Offline Local** | Deep Abstract Syntax Tree compiler inspection strictly enforcing read-only `SELECT` queries before database execution. |
 | **Database Engines** | SQLite + DuckDB | **100% Offline Local** | Relational databases and in-memory vectorized CSV tables reside directly on the local filesystem. |
 

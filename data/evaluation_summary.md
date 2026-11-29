@@ -1,6 +1,6 @@
 # Voice Data Analyst — Empirical Evaluation & Benchmark Report
 
-**Execution Date:** 2026-11-27 22:41:19
+**Execution Date:** 2026-11-29 10:55:12
 
 ## 1. Domain Phonetic Word Error Rate (WER) & Entity Recovery
 
@@ -53,11 +53,11 @@
 
 | Pipeline Stage | Mean (ms) | Min (ms) | Max (ms) |
 | :--- | :--- | :--- | :--- |
-| **Domain Correction** | 4.99 ms | 3.85 ms | 6.38 ms |
-| **Source Routing** | 1.74 ms | 1.52 ms | 2.02 ms |
-| **Schema Linking** | 2.23 ms | 1.22 ms | 2.82 ms |
-| **Sql Generation** | 1058.33 ms | 653.66 ms | 1634.74 ms |
-| **Db Execution** | 20.72 ms | 10.91 ms | 34.91 ms |
-| **Spoken Insight** | 499.73 ms | 2.69 ms | 774.08 ms |
-| **Tts Synthesis** | 423.14 ms | 264.72 ms | 573.16 ms |
-| **Total Turnaround** | 2010.92 ms | 1108.45 ms | 2665.19 ms |
+| **Domain Correction** | 4.96 ms | 3.25 ms | 7.12 ms |
+| **Source Routing** | 2.84 ms | 0.95 ms | 6.51 ms |
+| **Schema Linking** | 2.23 ms | 0.57 ms | 4.32 ms |
+| **Sql Generation** | 906.01 ms | 649.94 ms | 1199.35 ms |
+| **Db Execution** | 16.64 ms | 10.9 ms | 21.92 ms |
+| **Spoken Insight** | 463.3 ms | 1.15 ms | 726.77 ms |
+| **Tts Synthesis** | 330.98 ms | 197.27 ms | 479.29 ms |
+| **Total Turnaround** | 1726.99 ms | 867.93 ms | 2371.84 ms |
