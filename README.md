@@ -182,14 +182,7 @@ Run only the empirical evaluation benchmark:
 .\.venv\Scripts\pytest.exe -v -s tests/test_evaluation_benchmark.py
 ```
 
----
 
-## 🎬 2-3 Minute Loom Video Demonstration
-
-- **Walkthrough Script:** [docs/demo_script.md](docs/demo_script.md)
-- **Video Link:** [Watch Loom Demo Video](https://www.loom.com/share/placeholder-voice-data-analyst) *(Placeholder: add your recorded link here)*
-
----
 
 ## 📁 Repository Structure
 
